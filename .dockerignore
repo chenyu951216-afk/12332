@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+__pycache__
+*.pyc
+.env
+*.log
+state.json
+latest_report.json
+
